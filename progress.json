@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:03:16.924Z",
+  "generated_at": "2026-11-29T21:59:03.645Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -689,6 +689,19 @@
       "last_pushed_at": "2026-11-29T19:03:16.957Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:26": {
+      "kind": "problem",
+      "id": "26",
+      "title": "Implementing Basic Autograd Operations",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/26",
+      "path": "problems/0026-implementing-basic-autograd-operations",
+      "first_solved_at": "2026-11-29T21:59:03.618Z",
+      "last_pushed_at": "2026-11-29T21:59:03.618Z",
+      "language": "python",
+      "lines": 64
     }
   }
 }
