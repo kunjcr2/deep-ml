@@ -21,7 +21,7 @@ class MixedPrecision:
         if gradients is None:
             return float(np.zeros_like(gradients))
 
-        gradients = np.asarray(gradients, dtype=np.float32) # ???
+        gradients = np.array(gradients, dtype=np.float32)
 
         if not np.all(np.isfinite(gradients)):
             return np.zeros_like(gradients, dtype=np.float32)
