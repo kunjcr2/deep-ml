@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:17:49.633Z",
+  "generated_at": "2026-12-02T19:16:19.509Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -780,6 +780,19 @@
       "last_pushed_at": "2026-12-02T18:17:50.207Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:298": {
+      "kind": "problem",
+      "id": "298",
+      "title": "Implement mHC Forward Pass",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/298",
+      "path": "problems/0298-implement-mhc-forward-pass",
+      "first_solved_at": "2026-12-02T19:16:19.888Z",
+      "last_pushed_at": "2026-12-02T19:16:19.888Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
