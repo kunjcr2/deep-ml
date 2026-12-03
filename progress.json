@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:50:07.042Z",
+  "generated_at": "2026-12-03T17:00:45.501Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -832,6 +832,19 @@
       "last_pushed_at": "2026-12-03T16:50:07.168Z",
       "language": "python",
       "lines": 39
+    },
+    "problem:1242": {
+      "kind": "problem",
+      "id": "1242",
+      "title": "Pure-Python String Parsing and Tokenizing",
+      "difficulty": "medium",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1242",
+      "path": "problems/1242-pure-python-string-parsing-and-tokenizing",
+      "first_solved_at": "2026-12-03T17:00:45.101Z",
+      "last_pushed_at": "2026-12-03T17:00:45.101Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
