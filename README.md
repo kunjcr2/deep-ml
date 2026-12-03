@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**63** solved · 62 problems · 1 labs · 0 math · 0 intuition
+**64** solved · 63 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-11-21 | [solution](problems/0007-matrix-transformation) |
 | [Mixed Precision Training](https://www.deep-ml.com/problems/160) | medium | 2026-12-01 | [solution](problems/0160-mixed-precision-training) |
 | [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2026-12-03 | [solution](problems/0316-mmlu-log-probability-scoring) |
+| [Rubric-Based LLM Judge Evaluation](https://www.deep-ml.com/problems/317) | medium | 2026-12-03 | [solution](problems/0317-rubric-based-llm-judge-evaluation) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-11-23 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-11-27 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Top-p (Nucleus) Sampling](https://www.deep-ml.com/problems/383) | medium | 2026-11-22 | [solution](problems/0383-top-p-nucleus-sampling) |
