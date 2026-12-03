@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:00:45.501Z",
+  "generated_at": "2026-12-03T21:03:07.170Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -845,6 +845,19 @@
       "last_pushed_at": "2026-12-03T17:00:45.101Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:318": {
+      "kind": "problem",
+      "id": "318",
+      "title": "Boxed Answer Extraction for Math Benchmarks",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/318",
+      "path": "problems/0318-boxed-answer-extraction-for-math-benchmarks",
+      "first_solved_at": "2026-12-03T21:03:06.470Z",
+      "last_pushed_at": "2026-12-03T21:03:06.470Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
