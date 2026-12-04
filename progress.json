@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:06:43.244Z",
+  "generated_at": "2026-12-04T01:20:09.682Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -884,6 +884,19 @@
       "last_pushed_at": "2026-12-04T01:06:43.157Z",
       "language": "python",
       "lines": 67
+    },
+    "problem:1137": {
+      "kind": "problem",
+      "id": "1137",
+      "title": "Top-K Largest Elements in a List",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1137",
+      "path": "problems/1137-top-k-largest-elements-in-a-list",
+      "first_solved_at": "2026-12-04T01:20:09.522Z",
+      "last_pushed_at": "2026-12-04T01:20:09.522Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
