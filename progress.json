@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:30:05.220Z",
+  "generated_at": "2026-12-11T23:09:47.987Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -988,6 +988,19 @@
       "last_pushed_at": "2026-12-11T22:30:04.457Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:149": {
+      "kind": "problem",
+      "id": "149",
+      "title": "Adadelta Optimizer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/149",
+      "path": "problems/0149-adadelta-optimizer",
+      "first_solved_at": "2026-12-11T23:09:47.282Z",
+      "last_pushed_at": "2026-12-11T23:09:47.282Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
