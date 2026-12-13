@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:15:56.659Z",
+  "generated_at": "2026-12-13T17:14:49.487Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1040,6 +1040,19 @@
       "last_pushed_at": "2026-12-13T15:15:55.263Z",
       "language": "python",
       "lines": 82
+    },
+    "problem:196": {
+      "kind": "problem",
+      "id": "196",
+      "title": "Warmup + Cosine Decay Schedule",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/196",
+      "path": "problems/0196-warmup-cosine-decay-schedule",
+      "first_solved_at": "2026-12-13T17:14:48.033Z",
+      "last_pushed_at": "2026-12-13T17:14:48.033Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
