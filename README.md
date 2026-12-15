@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**81** solved · 80 problems · 1 labs · 0 math · 0 intuition
+**82** solved · 81 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -68,6 +68,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Direct Preference Optimization (DPO) Loss](https://www.deep-ml.com/problems/382) | medium | 2026-11-22 | [solution](problems/0382-direct-preference-optimization-dpo-loss) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-28 | [solution](problems/0151-dropout-layer) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-11-25 | [solution](problems/0049-implement-adam-optimization-algorithm) |
+| [Implement AdamW Optimizer Step](https://www.deep-ml.com/problems/169) | medium | 2026-12-15 | [solution](problems/0169-implement-adamw-optimizer-step) |
 | [Implement mHC Forward Pass](https://www.deep-ml.com/problems/298) | medium | 2026-12-02 | [solution](problems/0298-implement-mhc-forward-pass) |
 | [Implement Self-Attention Mechanism](https://www.deep-ml.com/problems/53) | medium | 2026-11-23 | [solution](problems/0053-implement-self-attention-mechanism) |
 | [Implement the Noisy Top-K Gating Function](https://www.deep-ml.com/problems/124) | medium | 2026-11-28 | [solution](problems/0124-implement-the-noisy-top-k-gating-function) |
