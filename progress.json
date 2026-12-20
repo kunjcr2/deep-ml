@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:25:30.819Z",
+  "generated_at": "2026-12-20T00:41:28.912Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1118,6 +1118,19 @@
       "last_pushed_at": "2026-12-18T18:25:30.445Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:390": {
+      "kind": "problem",
+      "id": "390",
+      "title": "Implement Multiquery Attention (MQA)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/390",
+      "path": "problems/0390-implement-multiquery-attention-mqa",
+      "first_solved_at": "2026-12-20T00:41:28.117Z",
+      "last_pushed_at": "2026-12-20T00:41:28.117Z",
+      "language": "python",
+      "lines": 42
     }
   }
 }
