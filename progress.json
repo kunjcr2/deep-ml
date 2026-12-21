@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:41:28.912Z",
+  "generated_at": "2026-12-21T06:08:12.800Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1131,6 +1131,19 @@
       "last_pushed_at": "2026-12-20T00:41:28.117Z",
       "language": "python",
       "lines": 42
+    },
+    "problem:59": {
+      "kind": "problem",
+      "id": "59",
+      "title": "Implement Long Short-Term Memory (LSTM) Network",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/59",
+      "path": "problems/0059-implement-long-short-term-memory-lstm-network",
+      "first_solved_at": "2026-12-21T06:08:11.732Z",
+      "last_pushed_at": "2026-12-21T06:08:11.732Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
