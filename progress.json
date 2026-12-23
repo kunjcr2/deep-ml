@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:45:19.977Z",
+  "generated_at": "2026-12-23T00:01:07.832Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1170,6 +1170,19 @@
       "last_pushed_at": "2026-12-22T00:45:19.011Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:1345": {
+      "kind": "problem",
+      "id": "1345",
+      "title": "A KV Cache for Autoregressive Decoding",
+      "difficulty": "hard",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1345",
+      "path": "problems/1345-a-kv-cache-for-autoregressive-decoding",
+      "first_solved_at": "2026-12-23T00:01:06.907Z",
+      "last_pushed_at": "2026-12-23T00:01:06.907Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
