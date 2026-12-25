@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**93** solved · 92 problems · 1 labs · 0 math · 0 intuition
+**94** solved · 93 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -91,6 +91,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Mixed Precision Training](https://www.deep-ml.com/problems/160) | medium | 2026-12-01 | [solution](problems/0160-mixed-precision-training) |
 | [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2026-12-03 | [solution](problems/0316-mmlu-log-probability-scoring) |
 | [Pure-Python String Parsing and Tokenizing](https://www.deep-ml.com/problems/1242) | medium | 2026-12-03 | [solution](problems/1242-pure-python-string-parsing-and-tokenizing) |
+| [Quaternion SLERP Interpolation](https://www.deep-ml.com/problems/1212) | medium | 2026-12-25 | [solution](problems/1212-quaternion-slerp-interpolation) |
 | [Rubric-Based LLM Judge Evaluation](https://www.deep-ml.com/problems/317) | medium | 2026-12-03 | [solution](problems/0317-rubric-based-llm-judge-evaluation) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-11-23 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-11-27 | [solution](problems/0025-single-neuron-with-backpropagation) |
