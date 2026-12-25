@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:39:19.475Z",
+  "generated_at": "2026-12-25T19:28:22.794Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1222,6 +1222,19 @@
       "last_pushed_at": "2026-12-25T18:39:18.480Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:858": {
+      "kind": "problem",
+      "id": "858",
+      "title": "Direct Logit Attribution for Transformer Components",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/858",
+      "path": "problems/0858-direct-logit-attribution-for-transformer-components",
+      "first_solved_at": "2026-12-25T19:28:21.572Z",
+      "last_pushed_at": "2026-12-25T19:28:21.572Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
