@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:46:34.416Z",
+  "generated_at": "2026-12-30T04:09:29.425Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1248,6 +1248,19 @@
       "last_pushed_at": "2026-12-26T18:46:33.675Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:1101": {
+      "kind": "problem",
+      "id": "1101",
+      "title": "SELECT all rows",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1101",
+      "path": "problems/1101-select-all-rows",
+      "first_solved_at": "2026-12-30T04:09:28.620Z",
+      "last_pushed_at": "2026-12-30T04:09:28.620Z",
+      "language": "sql",
+      "lines": 3
     }
   }
 }
