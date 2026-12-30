@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:35:31.313Z",
+  "generated_at": "2026-12-30T19:08:16.489Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1274,6 +1274,19 @@
       "last_pushed_at": "2026-12-30T04:35:30.430Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:968": {
+      "kind": "problem",
+      "id": "968",
+      "title": "Triton: Vector Addition Kernel",
+      "difficulty": "easy",
+      "category": "Triton",
+      "url": "https://www.deep-ml.com/problems/968",
+      "path": "problems/0968-triton-vector-addition-kernel",
+      "first_solved_at": "2026-12-30T19:08:14.644Z",
+      "last_pushed_at": "2026-12-30T19:08:14.644Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
