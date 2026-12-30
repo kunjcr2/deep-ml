@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:09:29.425Z",
+  "generated_at": "2026-12-30T04:35:31.313Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1261,6 +1261,19 @@
       "last_pushed_at": "2026-12-30T04:09:28.620Z",
       "language": "sql",
       "lines": 3
+    },
+    "problem:759": {
+      "kind": "problem",
+      "id": "759",
+      "title": "Interleaved CSA-HCA Layer Assignment",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/759",
+      "path": "problems/0759-interleaved-csa-hca-layer-assignment",
+      "first_solved_at": "2026-12-30T04:35:30.430Z",
+      "last_pushed_at": "2026-12-30T04:35:30.430Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
