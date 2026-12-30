@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:08:16.489Z",
+  "generated_at": "2026-12-30T22:03:17.780Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1287,6 +1287,19 @@
       "last_pushed_at": "2026-12-30T19:08:14.644Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:969": {
+      "kind": "problem",
+      "id": "969",
+      "title": "Triton: Element-wise ReLU",
+      "difficulty": "easy",
+      "category": "Triton",
+      "url": "https://www.deep-ml.com/problems/969",
+      "path": "problems/0969-triton-element-wise-relu",
+      "first_solved_at": "2026-12-30T22:03:16.885Z",
+      "last_pushed_at": "2026-12-30T22:03:16.885Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
