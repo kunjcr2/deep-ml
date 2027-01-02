@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:20:26.070Z",
+  "generated_at": "2027-01-02T01:11:47.511Z",
   "items": {
     "problem:7": {
       "kind": "problem",
@@ -1313,6 +1313,19 @@
       "last_pushed_at": "2026-12-31T01:20:24.744Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:971": {
+      "kind": "problem",
+      "id": "971",
+      "title": "Triton: Row-wise Sum",
+      "difficulty": "medium",
+      "category": "Triton",
+      "url": "https://www.deep-ml.com/problems/971",
+      "path": "problems/0971-triton-row-wise-sum",
+      "first_solved_at": "2027-01-02T01:11:45.944Z",
+      "last_pushed_at": "2027-01-02T01:11:45.944Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
